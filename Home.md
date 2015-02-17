@@ -1,3 +1,7 @@
+#Välkommen till Kunskapsskolan
+##Vilka är vi?
+Vår hemsida kan återfinnas [här](http://kunskapsskolan.se/) men skall nu omarbetas.
+
 ##Kundbeskrivning
-Kunden är skolledningen för skolapunktskola, de önskar en hemsida att presentera för föräldrar och eventuella elever för att lättare kunna snärja dem i sina "nät".
+Vi gillar inte att använda ordet kunder, vi har elever och föräldrar. Ordet kunder ger ett sådant affärslikt intryck. Vi är mer familjära och vill att alla ska trivas.
 
