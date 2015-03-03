@@ -8,5 +8,7 @@ Vi gillar egentligen inte att använda ordet kunder, vi har elever och föräldr
 Våra elever får tidigt lära sig av användandet av elektroniska medel för att bidra i sina studier. Självklart har vi inte enbart elektroniska medel utan använder oss också av penna och papper.
 
 ##Personas
+Beskrivning av den typiska användaren och användningsområdena.
 
+Den vanliga användaren är en förälder som är intresserad av skolan eller en förälder som undrar om uppkommande utflykter eller studieresultatet hos sitt barn. 
 ##Scenarios
