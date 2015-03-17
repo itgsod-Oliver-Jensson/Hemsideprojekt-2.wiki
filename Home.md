@@ -10,5 +10,8 @@ Våra elever får tidigt lära sig av användandet av elektroniska medel för at
 ##Personas
 Beskrivning av den typiska användaren och användningsområdena.
 
-Den vanliga användaren är en förälder som är intresserad av skolan eller en förälder som undrar om uppkommande utflykter eller studieresultatet hos sitt barn. 
+Den vanliga användaren är en förälder som är intresserad av skolan eller en förälder som undrar om uppkommande utflykter eller studieresultatet hos sitt barn. Mindre vanliga besökare på sidan innefattar elever som vill utreda sina studieresultat eller en 
+
+
+*hej
 ##Scenarios
