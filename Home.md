@@ -1,6 +1,6 @@
-#Välkommen till Kunskapsskolan
+#Välkommen till Uringe
 ##Vilka är vi?
-Vår hemsida kan återfinnas [här](http://kunskapsskolan.se/) men skall nu omarbetas.
+Vi har för närvarande ingen hemsida
 
 ##Kundbeskrivning
 Vi gillar egentligen inte att använda ordet kunder, vi har elever och föräldrar. Ordet "kunder" ger ett sådant "affärslikt" intryck. Vi är mer familjära och vill att alla ska trivas.
